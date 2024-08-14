@@ -9,3 +9,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest -v
+      - run: python3 -m inspection samples/validation.csv samples/next.csv --minutes 26

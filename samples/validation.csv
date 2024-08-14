@@ -1,0 +1,13 @@
+queue,score,fault,minutes,miss,alarm
+wheel,0.87,1,6,12,1
+wheel,0.84,0,4,12,1
+wheel,0.80,1,8,12,1
+wheel,0.50,0,6,12,1
+brake,0.73,1,8,36,3
+brake,0.68,0,4,36,3
+brake,0.68,1,6,36,3
+brake,0.36,0,7,36,3
+light,0.93,0,3,7,1
+light,0.81,1,5,7,1
+light,0.44,1,4,7,1
+light,0.29,0,3,7,1
